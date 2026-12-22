@@ -1,0 +1,4 @@
+myst-parser==5.2.1
+pytest==9.0.3
+Sphinx==9.2.0
+sphinx-autodoc-typehints==3.17.13

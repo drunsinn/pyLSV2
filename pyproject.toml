@@ -57,11 +57,11 @@ dev = [
     "sphinx-autodoc-typehints>=2.3",
     "codespell>=2.4",
     "sshtunnel>=0.4",
-    "paramiko==3.5.1",
+    "paramiko>=5.0.0",
 ]
 lint = ["ruff>=0.9.7"]
 format = ["black>=25.0"]
-ssh = ["sshtunnel>=0.4", "paramiko==3.5.1"]
+ssh = ["sshtunnel>=0.4", "paramiko>=5.0.0"]
 
 
 [tool.hatch.version]
